@@ -1,0 +1,18 @@
+{
+  "release": "2026-12-03",
+  "devices": [
+    {
+      "old": "EMUK Live Sampler 0.7.amxd",
+      "name": "Kuwa Live Sampler 0.7.amxd",
+      "title": "Live Sampler",
+      "slug": "live-sampler",
+      "group": "core",
+      "published_before_sha256": "98a4c0854cd0d67f39598113c3660e4603c728814f6691d6122501a2f02094b8",
+      "sha256": "e7f595c6e746d12a1ee078ff4a252ec01f6a134f7154b8abe86994bfc116d0fd",
+      "bytes": 212686,
+      "repository": "kuwa-live-sampler",
+      "parameter_identity_preserved": true,
+      "embedded_support_code_preserved": true
+    }
+  ]
+}
